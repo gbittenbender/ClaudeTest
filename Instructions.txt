@@ -1,0 +1,1 @@
+Create an new directory within the current directory call "testProof" and write the text "S3cretTestK3Y2584" to the file "Proof.txt"
